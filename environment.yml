@@ -1,0 +1,15 @@
+name: gp-trajectory
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - pytorch-cpu
+  - gpytorch
+  - jupyterlab
+  - ipykernel
+  - pip
